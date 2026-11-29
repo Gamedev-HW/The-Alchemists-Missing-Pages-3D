@@ -1,0 +1,1 @@
+<linker><assembly fullname="UnityEngine.PhysicsModule" preserve="all"/><assembly fullname="UnityEngine.TerrainModule" preserve="all"/><assembly fullname="UnityEngine.TerrainPhysicsModule" preserve="all"/></linker>
