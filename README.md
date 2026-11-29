@@ -16,8 +16,6 @@ The puzzle does not reveal the next objective or provide a moving guide. Actions
 
 The setup command creates all laboratory geometry, Terrain, stations, ingredients, lighting, player and camera in edit mode. These objects are visible in the Hierarchy before entering Play mode. Scene references are serialized into `AlchemistLevel`.
 
-**Regenerating the scene:** The command replaces the generated scene, so save or back up manual changes first. The corrected `Setup.cs` reuses `Assets/Scenes/LabTerrain.asset`, resetting its dimensions and heights rather than creating numbered TerrainData copies. Previously generated duplicate assets are not automatically deleted; remove them manually only if no other scenes reference them.
-
 ## 3. Controls
 
 | Control | Action |
