@@ -161,5 +161,5 @@ The explicit state machine has two phases, `Brewing` and `Complete`. During brew
 ## 12. Links
 
 - Original 2D game: https://github.com/Gamedev-HW/The-Alchemists-Missing-Pages
-- 3D GitHub repository: 
+- 3D GitHub repository: https://github.com/Gamedev-HW/The-Alchemists-Missing-Pages-3D
 - 3D itch.io playable build: https://gamedev-hw.itch.io/the-alchemists-missing-pages-3d
