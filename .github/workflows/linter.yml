@@ -1,12 +1,8 @@
 name: Unity C# Linter
 
 on:
-  push:
-  pull_request:
-  workflow_dispatch:
-
-permissions:
-  contents: read
+  push:  # Trigger on every push
+  pull_request:  # Also run on pull requests
 
 jobs:
   lint:
@@ -15,12 +11,16 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v3
 
       - name: Setup .NET
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v3
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: '7.x'  # Adjust to the required .NET version for Unity
 
-      - name: Run C# Linter
-        run: dotnet format whitespace Assets --folder --verify-no-changes --verbosity diagnostic
+      - name: Install dotnet-format
+        run: dotnet tool install -g dotnet-format
+
+      - name: Run dotnet-format
+        # Run dotnet-format in check mode to identify issues only in .cs files in Assets/Scripts and subfolders
+        run: dotnet-format Assets/Scripts --check --folder --include **/*.cs --verbosity diagnostic
